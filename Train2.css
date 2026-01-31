@@ -1,0 +1,90 @@
+body{
+    width: 100%;
+    height: 100vh;
+    padding: 0%;
+    margin: 0%;
+    background: hsl(30, 38%, 92%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    width: 600px;
+    height: 500px;
+    border-radius: 20px;
+    background: hsl(0, 0%, 100%);
+    display: flex ;
+    gap: 20px;
+    
+}
+
+.img{
+    width: 50%;
+    height: 100%;
+    border-top-left-radius: 20px ;
+    border-bottom-left-radius: 20px ;
+    background-image: url("./image-product-desktop.jpg");
+    background-position: center;
+    background-size: cover;
+
+}
+
+.txt{
+    width: 50%;
+    height: 100%;
+    color:hsl(0, 0%, 100%);
+    padding: 20px;
+}
+
+#First{
+    color: hsl(228, 12%, 48%);
+    font-family: "Montserrat";
+    font-weight: 500 ;
+}
+#second{
+    width: 85% ;
+    font-family: "Fraunces" ;
+    font-weight: 700 ;
+    color: hsl(212, 21%, 14%);
+}
+#text{
+    font-family: "Montserrat";
+    font-weight: 500 ;
+    width:87% ;
+    color: hsl(228, 12%, 48%);
+    font-size: 14px ;
+    word-spacing: 4px;
+}
+
+.txt2{
+    width: 100% ;
+    display: flex;
+    font-family: "Fraunces" ;
+    font-weight: 700 ;
+    gap: 30px;
+}
+#text1{
+    color:  hsl(158, 36%, 37%);
+    display: flex;
+    align-items: left;
+}
+#text2{
+
+    display: flex;
+    align-items: left;
+    color: hsl(228, 12%, 48%);
+    margin-top: 30px;
+}
+.btn{
+    width:80%;
+    height:60px ;
+    background:  hsl(158, 36%, 37%);
+    border-radius: 10px ;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat";
+    font-weight: 500 ;
+    
+}
+
